@@ -52,31 +52,6 @@ The script saves a `UR3_Cobot_Fault_Results/` directory and a generated `UR3_Cob
 
 The reported warning penalties use **hypothetical** false-negative-to-false-positive cost ratios (8:1 for protective stops, 5:1 for grip loss), not measured financial costs or a certified safety assessment. All numerical values above are derived from `results/tables/Table_8_Test_Warning_Comparison.csv`.
 
-## Repository contents
-
-```text
-UR3-Cobot-Fault-Monitoring/
-├── README.md                         # This overview and reproducibility guidance
-├── UR3_Cobot_Fault_Detection_Colab.ipynb
-├── UR3_Cobot_Fault_Detection.py
-├── requirements.txt
-├── .gitignore
-├── GITHUB_UPLOAD_INSTRUCTIONS.md
-├── DATASET_AND_LICENSE_NOTES.md
-├── docs/
-│   ├── RESEARCH_PROTOCOL.md
-│   └── Reference_Verification_Report.pdf
-├── paper/
-│   ├── UR3_Cobot_Conference_Paper.docx
-│   └── UR3_Cobot_Conference_Paper.pdf
-└── results/
-    ├── experiment_summary.json
-    ├── DATASET_SOURCE.txt
-    ├── READ_ME_RESULTS.txt
-    ├── figures/                 # 11 experimental figures
-    ├── tables/                  # All published outputs and supporting CSV records
-    └── models/                  # Two trained joblib model files
-```
 
 The `paper/` directory is a **draft manuscript with author/repository placeholders**; review it before making the repository public or submitting the paper. The verified reference audit is in `docs/`.
 
