@@ -1,0 +1,22 @@
+# Python cache and transient outputs
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+*.log
+.env
+.venv/
+venv/
+
+# UCI dataset should be fetched from its source, not committed
+dataset_02052023.xlsx
+ur3_cobotops.zip
+
+# Generated result archive (individual reviewed outputs are tracked in results/)
+UR3_Cobot_Fault_Results.zip
+UR3_Cobot_Fault_Results/
+
+# OS metadata
+.DS_Store
+Thumbs.db
